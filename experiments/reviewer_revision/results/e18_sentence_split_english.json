@@ -1,0 +1,170 @@
+{
+  "experiment": "e18_sentence_split_english",
+  "run_at": "2026-12-27T00:14:40",
+  "python": "3.10.11",
+  "sklearn": "1.6.1",
+  "results": {
+    "n_aspects": 18178,
+    "n_sentences": 6307,
+    "class_counts": {
+      "negative": 9175,
+      "positive": 9003
+    },
+    "rows": {
+      "Decision Tree": {
+        "accuracy": 0.6479260644735394,
+        "macro_f1": 0.6459325354471324,
+        "accuracy_fold_std": 0.01346715522059735,
+        "macro_f1_fold_std": 0.012990180413436313,
+        "recall": {
+          "negative": 0.7161852861035423,
+          "positive": 0.5783627679662334
+        },
+        "confusion_rows_true_neg_pos": [
+          [
+            6571,
+            2604
+          ],
+          [
+            3796,
+            5207
+          ]
+        ]
+      },
+      "Linear SVM": {
+        "accuracy": 0.7759379469688634,
+        "macro_f1": 0.7758071919044416,
+        "accuracy_fold_std": 0.005607358870210922,
+        "macro_f1_fold_std": 0.005709513354886251,
+        "recall": {
+          "negative": 0.7925885558583107,
+          "positive": 0.7589692324780629
+        },
+        "confusion_rows_true_neg_pos": [
+          [
+            7272,
+            1903
+          ],
+          [
+            2170,
+            6833
+          ]
+        ]
+      },
+      "Stacking Ensemble": {
+        "accuracy": 0.7763230278358455,
+        "macro_f1": 0.7762536910608007,
+        "accuracy_fold_std": 0.005445164411133005,
+        "macro_f1_fold_std": 0.005515283035660091,
+        "recall": {
+          "negative": 0.7864850136239782,
+          "positive": 0.7659668999222481
+        },
+        "confusion_rows_true_neg_pos": [
+          [
+            7216,
+            1959
+          ],
+          [
+            2107,
+            6896
+          ]
+        ]
+      },
+      "Stacking without SMOTE": {
+        "accuracy": 0.7761579931785675,
+        "macro_f1": 0.776118641811905,
+        "accuracy_fold_std": 0.005059860680689454,
+        "macro_f1_fold_std": 0.005130355835032551,
+        "recall": {
+          "negative": 0.782016348773842,
+          "positive": 0.7701877152060425
+        },
+        "confusion_rows_true_neg_pos": [
+          [
+            7175,
+            2000
+          ],
+          [
+            2069,
+            6934
+          ]
+        ]
+      }
+    },
+    "stacking_vs": {
+      "Decision Tree": {
+        "only_baseline_correct": 1656,
+        "only_stacking_correct": 3990,
+        "p_value": 4.658346619009331e-218,
+        "stacking_minus_other_accuracy": 0.1283969633623061,
+        "ci95_sentence_bootstrap": [
+          0.11984048679277606,
+          0.13761018270226136
+        ]
+      },
+      "Linear SVM": {
+        "only_baseline_correct": 124,
+        "only_stacking_correct": 131,
+        "p_value": 0.707193157319874,
+        "stacking_minus_other_accuracy": 0.00038508086698207933,
+        "ci95_sentence_bootstrap": [
+          -0.0012241352367553249,
+          0.0021190529045152255
+        ]
+      },
+      "Stacking without SMOTE": {
+        "only_baseline_correct": 83,
+        "only_stacking_correct": 86,
+        "p_value": 0.8777899471847895,
+        "stacking_minus_other_accuracy": 0.00016503465727801814,
+        "ci95_sentence_bootstrap": [
+          -0.001203211531418082,
+          0.0015051578340527746
+        ]
+      }
+    },
+    "chosen_per_fold": {
+      "Decision Tree": [
+        {
+          "max_depth": 20,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 20,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 50,
+          "min_samples_leaf": 1
+        },
+        {
+          "max_depth": 20,
+          "min_samples_leaf": 5
+        },
+        {
+          "max_depth": 20,
+          "min_samples_leaf": 1
+        }
+      ],
+      "Linear SVM": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        },
+        {
+          "C": 0.1
+        }
+      ]
+    }
+  },
+  "paper": {}
+}

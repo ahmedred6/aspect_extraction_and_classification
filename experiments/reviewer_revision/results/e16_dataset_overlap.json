@@ -1,0 +1,41 @@
+{
+  "experiment": "e16_dataset_overlap",
+  "run_at": "2026-12-26T23:20:15",
+  "python": "3.10.11",
+  "sklearn": "1.6.1",
+  "results": {
+    "router_in_polarity": {
+      "n_b": 5360,
+      "exact": 3535,
+      "near": 0,
+      "share": 0.6595149253731343
+    },
+    "hotels_in_router": {
+      "n_b": 4790,
+      "exact": 0,
+      "near": 1,
+      "share": 0.00020876826722338206
+    },
+    "hotels_in_polarity": {
+      "n_b": 4790,
+      "exact": 19,
+      "near": 12,
+      "share": 0.006471816283924844
+    },
+    "polarity_test_in_train": {
+      "n_b": 13334,
+      "exact": 24,
+      "near": 0,
+      "share": 0.001799910004499775
+    },
+    "hotel_sentences_inside_router_reviews": {
+      "n": 4471,
+      "found": 15
+    },
+    "hotel_sentences_inside_polarity_reviews": {
+      "n": 4471,
+      "found": 379
+    }
+  },
+  "paper": {}
+}

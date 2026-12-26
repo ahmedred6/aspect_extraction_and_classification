@@ -1,0 +1,22 @@
+{
+  "experiment": "e17_split_leakage_english",
+  "run_at": "2026-12-26T23:23:49",
+  "python": "3.10.11",
+  "sklearn": "1.6.1",
+  "results": {
+    "n": 18178,
+    "sentences": 6307,
+    "paper_test_aspects_with_sentence_in_train": 0.8605610561056105,
+    "aspect_split": {
+      "accuracy": 0.7990428740260546,
+      "std": 0.003477231824412702,
+      "macro_f1": 0.7989529709740452
+    },
+    "sentence_split": {
+      "accuracy": 0.7762554770616894,
+      "std": 0.005445164411133005,
+      "macro_f1": 0.7761588008270623
+    }
+  },
+  "paper": {}
+}

@@ -81,7 +81,7 @@ def chat(messages, max_tokens, key, retries=4):
             return r["choices"][0]["message"]["content"], r.get("model", MODEL)
         except urllib.error.HTTPError as e:
             msg = e.read().decode("utf-8", "replace")
-            if "insufficient_quota" in msg or "quota" in msg.lower() and e.code in (403, 429):
+            if "insufficient_quota" in msg or "Arrearage" in msg or "quota" in msg.lower() and e.code in (403, 429):
                 raise QuotaExhausted(msg[:300])
             if e.code in (400, 429, 500, 502, 503, 504) and attempt < retries - 1:
                 time.sleep(5 * (attempt + 1)); continue

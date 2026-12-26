@@ -1,0 +1,22 @@
+{
+  "experiment": "e17_split_leakage_arabic",
+  "run_at": "2026-12-26T23:22:07",
+  "python": "3.10.11",
+  "sklearn": "1.6.1",
+  "results": {
+    "n": 9826,
+    "sentences": 4638,
+    "paper_test_aspects_with_sentence_in_train": 0.7410986775178027,
+    "aspect_split": {
+      "accuracy": 0.9036231197533645,
+      "std": 0.007221790646915151,
+      "macro_f1": 0.8950798252321033
+    },
+    "sentence_split": {
+      "accuracy": 0.8886374205868236,
+      "std": 0.010365939045462607,
+      "macro_f1": 0.878062507315111
+    }
+  },
+  "paper": {}
+}
